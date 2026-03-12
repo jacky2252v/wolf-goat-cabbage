@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolf, Goat, and Cabbage Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Wolf, Goat, & Cabbage</h1>
+            <p>Help the farmer transport all items across the river. But watch out! The wolf will eat the goat, and the goat will eat the cabbage if left alone!</p>
+        </header>
+
+        <main class="game-board">
+            <div id="left-bank" class="bank dropzone">
+                <h2>Left Bank</h2>
+                <div class="items-container">
+                    <!-- Items start here -->
+                </div>
+            </div>
+
+            <div class="river-area">
+                <div class="river"></div>
+                <div id="boat" class="boat at-left">
+                    <div class="boat-capacity">
+                        <div id="farmer" class="item farmer" title="Farmer">👨‍🌾</div>
+                        <div id="boat-slot" class="slot dropzone"></div>
+                    </div>
+                </div>
+                <button id="move-boat-btn" class="action-btn">Cross River 🌊</button>
+            </div>
+
+            <div id="right-bank" class="bank dropzone">
+                <h2>Right Bank</h2>
+                <div class="items-container"></div>
+            </div>
+        </main>
+
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <h2 id="modal-title">Game Over!</h2>
+                <p id="modal-message">The wolf ate the goat!</p>
+                <button id="restart-btn" class="action-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
